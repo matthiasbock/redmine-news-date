@@ -1,0 +1,9 @@
+<%# This file extends the News form to add a created_on date field %>
+<%# Ensure you load this via Deface or replace the original form %>
+
+<p>
+  <%= f.label :created_on, 'Created On (override date)' %><br />
+  <%= f.datetime_select :created_on, include_seconds: true %>
+</p>
+
+<% Rails.logger.info 'Rendering News form with created_on field...' %>
